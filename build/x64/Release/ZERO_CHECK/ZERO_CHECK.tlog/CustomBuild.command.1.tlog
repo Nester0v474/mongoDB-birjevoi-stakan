@@ -1,0 +1,10 @@
+^D:\MONGODB BIRJEVOI STAKAN\BUILD\CMAKEFILES\ADCDB5409655EFB33C0ABE2CFDDC4E9D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/mongoDB birjevoi stakan" "-BD:/mongoDB birjevoi stakan/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/mongoDB birjevoi stakan/build/orderbook_mongodb_connector.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

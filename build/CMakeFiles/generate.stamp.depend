@@ -1,0 +1,62 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindDependencyMacro.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeGenericSystem.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeInitializeConfigs.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeRCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeSystemSpecificInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeCXXLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Linker/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Linker/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-Initialize.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/WindowsPaths.cmake
+D:/mongoDB birjevoi stakan/CMakeLists.txt
+D:/mongoDB birjevoi stakan/build/CMakeFiles/4.1.0-rc2/CMakeCXXCompiler.cmake
+D:/mongoDB birjevoi stakan/build/CMakeFiles/4.1.0-rc2/CMakeRCCompiler.cmake
+D:/mongoDB birjevoi stakan/build/CMakeFiles/4.1.0-rc2/CMakeSystem.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bson-2.2.3/00-mongo-platform-targets.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bson-2.2.3/bsonConfig.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bson-2.2.3/bsonConfigVersion.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bson-2.2.3/bson_shared-targets-debug.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bson-2.2.3/bson_shared-targets-release.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bson-2.2.3/bson_shared-targets.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bsoncxx/bsoncxx-config-version.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bsoncxx/bsoncxx-config.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bsoncxx/bsoncxx_targets-debug.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bsoncxx/bsoncxx_targets-release.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/bsoncxx/bsoncxx_targets.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongoc-2.2.3/mongoc-targets-debug.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongoc-2.2.3/mongoc-targets-release.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongoc-2.2.3/mongoc-targets.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongoc-2.2.3/mongocConfig.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongoc-2.2.3/mongocConfigVersion.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongocxx/mongocxx-config-version.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongocxx/mongocxx-config.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongocxx/mongocxx_targets-debug.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongocxx/mongocxx_targets-release.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/mongocxx/mongocxx_targets.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/unofficial-utf8proc/unofficial-utf8proc-config.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/utf8proc/utf8proc-config-version.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/utf8proc/utf8proc-config.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/utf8proc/utf8proc-targets-debug.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/utf8proc/utf8proc-targets-release.cmake
+D:/mongoDB birjevoi stakan/vcpkg/installed/x64-windows/share/utf8proc/utf8proc-targets.cmake

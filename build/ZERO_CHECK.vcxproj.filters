@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\mongoDB birjevoi stakan\build\CMakeFiles\adcdb5409655efb33c0abe2cfddc4e9d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6BF074DE-265A-3482-93A4-08BA557783B3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

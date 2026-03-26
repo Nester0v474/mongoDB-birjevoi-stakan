@@ -1,0 +1,5 @@
+D:/mongoDB birjevoi stakan/build/CMakeFiles/compile_test.dir
+D:/mongoDB birjevoi stakan/build/CMakeFiles/ob_mongodb.dir
+D:/mongoDB birjevoi stakan/build/CMakeFiles/mongodb_smoke.dir
+D:/mongoDB birjevoi stakan/build/CMakeFiles/ALL_BUILD.dir
+D:/mongoDB birjevoi stakan/build/CMakeFiles/ZERO_CHECK.dir
